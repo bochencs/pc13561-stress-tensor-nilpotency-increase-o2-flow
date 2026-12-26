@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this proof or repository, please cite it as below."
+title: "Stress-tensor nilpotency increases from 3 to 5 in a mass deformation of the free O(2) theory (PC-13561)"
+type: software
+authors:
+  - family-names: "Chen"
+    given-names: "Bo"
+    affiliation: "University of Hong Kong"
+date-released: "2026-12-26"
+repository-code: "https://github.com/bochencs/pc13561-stress-tensor-nilpotency-increase-o2-flow"

@@ -1,0 +1,10 @@
+(2, 3) power 4 neutral words 12 C2 pairs 32 rank 11 zero False
+(2, 3) power 5 neutral words 23 C2 pairs 96 rank 23 zero True
+(2, 3, 4, 5) power 4 neutral words 61 C2 pairs 244 rank 60 zero False
+(2, 3, 4, 5) power 5 neutral words 154 C2 pairs 1128 rank 154 zero True
+(0, 1) power 2 neutral words 12 C2 pairs 20 rank 10 zero False
+(0, 1) power 3 neutral words 38 C2 pairs 165 rank 37 zero True
+(0, 1, 2, 3) power 2 neutral words 20 C2 pairs 29 rank 16 zero False
+(0, 1, 2, 3) power 3 neutral words 81 C2 pairs 356 rank 79 zero True
+(0, 1, 2, 3, 6, 7) power 2 neutral words 59 C2 pairs 118 rank 49 zero False
+(0, 1, 2, 3, 6, 7) power 3 neutral words 342 C2 pairs 2444 rank 330 zero True
